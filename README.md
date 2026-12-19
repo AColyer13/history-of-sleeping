@@ -1,25 +1,21 @@
-# The History and Art of Sleeping
+# History of Sleeping
 
-A minimal Next.js skeleton for a research project on the history of sleep practices and the evidence behind sleep science. The home page is a title and a short intro placeholder. Working pages are not built yet.
+A zero-dependency static reading room for the research wiki on segmented sleep, the siesta, beds, sleep stages, circadian biology, and sleep debt.
 
-Research notes live in [`/research`](research). The workspace method is [`research/AGENTS.md`](research/AGENTS.md). `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` are immutable provenance.
+The site is vanilla HTML, CSS, and JavaScript. `scripts/build.js` parses `research/wiki/` with Node’s built-in `fs` and `path` modules and writes an allowlisted `_site/` directory for GitHub Pages.
 
-## Stack
-
-- Next.js (App Router) and React
-- TypeScript
-- Tailwind CSS
-
-## Run locally
+## Build locally
 
 ```bash
-npm install
-npm run dev
+node scripts/build.js
 ```
 
-Open the URL printed by the dev server (default [http://localhost:3000](http://localhost:3000)).
+Serve `_site/` with any static file server, then open the printed URL. Hash routes such as `#/page/concept-segmented-sleep` work on GitHub Pages without extra rewrite rules.
 
-```bash
-npm run build
-npm run lint
-```
+## Live site
+
+[https://acolyer13.github.io/history-of-sleeping/](https://acolyer13.github.io/history-of-sleeping/)
+
+## Research provenance
+
+`research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` are immutable provenance. The public site publishes compiled wiki pages only. It does not publish `research/lab/`, internal logs, or `program.md`.
