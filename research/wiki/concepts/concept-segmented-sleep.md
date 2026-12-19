@@ -1,0 +1,255 @@
+---
+slug: concept-segmented-sleep
+title: "Segmented sleep"
+kind: concept
+wiki_status: LEGACY-UNVERIFIED
+raw_file: missing
+claims: [F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011]
+---
+
+# Segmented sleep
+
+**Wiki status: LEGACY-UNVERIFIED.** This page records legacy ledger provenance from `findings.tsv` and `findings-log.md`. No file in `raw/` was opened. This page is not a KEEP.
+
+Brief question 1. Claim wording and locators stay on the source pages. This concept page does not restate them as findings.
+
+## Legacy rows
+
+- F001 — legacy status kept — legacy tier tier1-primary — [[src-boorde-furnivall-1870]] — remote W033 KEEP (2026-11-07), p. 246, "fyrste slepe"; F001 not promoted
+- F002 — legacy status kept — legacy tier tier1-primary — [[src-ekirch-2001]] — remote W157 KEEP (2026-11-23), note 65, sixty-three references in fifty-eight sources, 1300–1800; F002 not promoted
+- F003 — legacy status kept — legacy tier tier1-primary — [[src-ekirch-2001]] — remote W158 KEEP (2026-11-23), notes 66–68, French, Italian, and Latin tallies; F003 not promoted
+- F004 — legacy status contested — legacy tier tier1-primary — [[src-ekirch-2001]] — remote W159 KEEP (2026-11-23), paragraph 28, two intervals on most evenings; still CONTESTED with W026; F004 not promoted
+- F005 — legacy status contested — legacy tier tier1-primary — [[src-boyce-2023]] — remote W026 KEEP (2026-11-06), conclusion, not the sole or predominant model; F005 not promoted
+- F006 — legacy status kept — legacy tier tier1-primary — [[src-boyce-2023]]
+- Opened imprint — [[src-caryl-job-1677]] — remote W060 KEEP (2026-11-11), 1677 Volume I, pp. 311–312, first sleep is the deep sleep; W061 DROP, no waking interval on that page
+- Opened imprint — [[src-baldwin-beware-the-cat-1570]] — remote W062 KEEP (2026-11-11), Gryffith 1570, "The Argument," first slepe at court on a night thought to be 28 December; W063 DROP, no second sleep on that page
+- Opened imprint — [[src-gombauld-endimion-1639]] — remote W064 KEEP (2026-11-11), Hurst 1639, p. 74, first sleep short and quiet, second troubled with dreams; W065 DROP, no timed gap
+- Opened imprint — [[src-shirley-constant-maid-1640]] — remote W066 KEEP (2026-11-12), Act IV, signature F, owls in their dead sleep; W067 DROP, not a human first and second sleep
+- Opened imprint — [[src-davenant-unfortunate-lovers-1643]] — remote W068 KEEP (2026-11-12), p. 42, sick constable after his first sleep on a cold bench; W069 DROP, a simile, no timed gap
+- Opened imprint — [[src-fidge-english-gusman-1652]] — remote W070 KEEP (2026-11-13), Hind's first sleep in the Counter; W071 KEEP, Allen pretends a broken first sleep; W072 DROP, not a household interval
+- Opened imprint — [[src-barkstead-okey-corbet-1662]] — remote W073 KEEP (2026-11-13), p. 40, first sleep till two o'clock and two sleeps since; W074 DROP, no timed gap
+- Opened imprint — [[src-perkins-jude-1606]] — remote W075 KEEP (2026-11-13), p. 73, second sleep is a spiritual slumber; W076 DROP, not a bodily night sleep
+- Opened imprint — [[src-cudworth-lincolns-inn-1664]] — remote W077 KEEP (2026-11-15), p. 53, Second Sleep means an unchanged resurrected body; W078 DROP, not a nightly second sleep
+- Opened imprint — [[src-amyraut-divine-dreams-1676]] — remote W079 KEEP (2026-11-16), p. 27, second sleep after a dream's affright; W080 KEEP, Cicero relates this; W081 DROP, no timed interval
+- Opened imprint — [[src-digby-receipts-1675]] — remote W082 KEEP (2026-11-16), p. (106), dates in the morning after first sleep, then sleep an hour or two; W083 DROP, that hour or two is the dose, not a waking gap
+- Opened imprint — [[src-aubrey-miscellanies-1696]] — remote W202 KEEP (2026-11-24), p. (109), urine after the first sleep, to the ashes of the ash-tree, bark of barberries; W203 DROP, no second sleep and no timed gap, and not a swallowed dose
+- Opened imprint — [[src-crichton-browne-stray-leaves-1927]] — remote W084 KEEP (2026-11-17), Brain Rest, pp. 126–127, intensity peaks between the first and second hours; W085 KEEP, beauty sleep secured unbroken; W086 DROP, not a biphasic gap
+- Opened imprint — [[src-bacon-works-1765]] — remote W087 KEEP (2026-11-18), Millar vol. IV, p. 491, §32, "sumatur mane inter somnos," a fourteen-day May opiate diet; W090 KEEP, vol. I, p. 428, "in the morning between sleeps," mithridate water, nitre, and saffron, once a week or fortnight; W088 DROP, those are not one quoted elixir; W089 DROP, no timed waking gap
+- Opened imprint — [[src-locke-essay-1690]] — remote W092 KEEP (2026-11-18), Book IV, p. 298, cannot with certainty affirm that all men sleep by intervals; W093 KEEP, Book II, p. 112, some sleep out whole stormy nights; W095 DROP, not a report that the pattern was common
+- Opened imprint — [[src-blackbourn-clitie-1688]] — remote W098 KEEP (2026-11-19), p. (195), sig. K 2, after first sleep, soft slumbers again; W099 KEEP, p. (196), could not sleep again that night; W100 DROP, no named second sleep and no clocked gap
+- Opened imprint — [[src-civil-wars-of-bantam-1683]] — remote W103 KEEP (2026-11-19), p. 5, two watches, after midnight better hopes than those that had the first sleep; W104 KEEP, repose until day; W106 DROP, not a household second sleep
+- Opened imprint — [[src-wither-iuvenilia-1633]] — remote W108 KEEP (2026-11-19), p. 239, M12r by count, "when thou wak'st from sleepe," then a dark den; W110 DROP, no first or second sleep and no timed gap
+- Opened imprint — [[src-bentley-monument-of-matrones-1582]] — remote W114 KEEP (2026-11-20), p. 997, signature Dddd.ij, "At mid-night, if you happen to awake"; W112 KEEP, p. 812, "from thine incarnation 1582"; W116 DROP, no first or second sleep and no timed gap
+- Opened imprint — [[src-taillepied-psichologie-1588]] — remote W118 KEEP (2026-11-20), Rouen, p. 168, about midnight, awakened from the first sleep, senses free and at rest; W119 KEEP, Fridays, Saturdays, and fast days; W120 DROP, no second sleep and no timed gap; W121 DROP, the Dido verse on p. 149 does not name sleep
+- Opened imprint — [[src-sidney-defence-of-poesie-1595]] — remote W122 KEEP (2026-11-21), sig. G 3, "first light of knowledge" and "first motions of courage" are Homer's, and the next leaf begins "courage."; W124 KEEP, "the sleepe of idlenesse"; W127 DROP, no first or second sleep and no timed gap
+- Opened imprint — [[src-new-practice-of-piety-1749]] — remote W130 KEEP (2026-11-21), p. 91, "when you awake, or cannot sleep," then "Stand in awe and sin not"; W129 KEEP, p. 90, undress, lie down, and settling to sleep; W132 KEEP, p. 91 is G6r by count; W133 DROP, no first or second sleep, and the title page does not name Bayly
+- Opened letter — [[src-erasmus-allen-3032]] — remote W137 KEEP (2026-11-21), Allen ep. 3032, p. 184, afternoon hours, servants at dinner, in bed waiting for the other sleep; W136 KEEP, Paris Euripides translations before Italy, nearly forty; W138 DROP, not an August night and not the English "families" / "second sleep"
+- Opened study — [[src-wright-2013]] — remote W141 KEEP (2026-11-22), one July camping week, sleep 6.7 ± 0.9 h versus 6.8 h ± 0.7 h, p = 0.268; W142 KEEP, no biphasic report; W144 DROP, not two weeks of camping
+- Opened treatise — [[src-haydocke-oneirologia-1605]] — remote W146 KEEP (2026-11-22), folio [58v], morning dreams from the mild vapours of the second concoction, and that is no great reason to call them truer; W147 KEEP, sleep performed "in the time of concotion," glossed as digestion; W149 DROP, no first or second sleep and no timed gap
+- Opened study — [[src-bohannan-1953]] — remote W152 KEEP (2026-11-22), p. 253, dusk to about 10 o'clock is sitting together; the middle of the night overlaps the time of the first sleep; the time of the second sleep is about 3 AM; W154 KEEP, p. 257, no counted subdivision of the day; W156 DROP, no waking gap, and the hut sentence is not in the article
+- Opened paper — [[src-wehr-1992]] — remote W167 KEEP (2026-11-23), page 104, seven subjects, each divided, usually two bouts, a 1–3 h waking interval; W166 KEEP, sleep episode 7.7 ± 2.2 h to 11.0 ± 0.8 h; W169 DROP, not two hours, four hours, two to three hours, and four hours
+- Opened paper — [[src-wehr-2001]] — remote W175 KEEP (2026-11-23), Table 1, EEG sleep onset 1.2 ± 1.0 h after melatonin onset, d.f. 9; W178 DROP, no four-part night; W179 CONTESTED, 1996 chapter pages 319–340 versus 321–342
+- Opened letter — [[src-ekirch-2016]] — remote W183 KEEP (2026-11-24), Thevet quoted in English, reference 5, pp. 147–9; W184 KEEP, not claimed as predominant for all non-Western preindustrial peoples, and the only Wehr citation is 1992; W186 DROP, no four-part night and no hut sentence
+- Opened leaves — [[src-thevet-1878]] — remote W180 KEEP (2026-11-24), page headed "— 148 —", no fixed eating hour, and after the first sleep they may get up to eat and then return to sleep; W182 DROP, no measured gap
+- Opened front matter — [[src-bohannan-tiv-1969]] — remote W170 KEEP (2026-11-23), 1969 title page, unchanged reprint of the 1953 survey; W171 DROP, no hut sentence in the front matter; W172 CONTESTED with the 1953 article on the end of the last field trip
+- F007 — legacy status kept — legacy tier tier1-primary — [[src-wehr-1993]] — remote countercheck 2026-11-06 confirms the audit flag (nocturnal sleep span not total sleep, omitted 2-week interval); still not a KEEP
+- F008 — legacy status dropped — legacy tier tier2-review — [[src-wehr-1993]]
+- F009 — legacy status dropped — legacy tier tier3-secondary — [[src-boyce-2023]]
+- F010 — legacy status kept — legacy tier tier1-primary — [[src-ekirch-2024]] — remote W029 KEEP (2026-11-07), later than first speculated, prevalent into the 1800s; W032 CONTESTED with Boyce on predominance; F010 not promoted
+- F011 — legacy status kept — legacy tier tier1-primary — [[src-ekirch-2001]]
+- Opened study — [[src-yetish-2015]] — remote W192 KEEP (2026-11-24), no scored "second sleep"; extended nocturnal waking called rare; W188 KEEP, sleep 5.7–7.1 h inside a 6.9–8.5 h period; W194 DROP, no measured midnight gap, Tables S1–S3 unread
+- Opened article — [[src-wickham-1895]] — remote W207 KEEP (2026-11-25), page 201, after the first sleep the men gather at the fires and enjoy some yarn; W206 KEEP, page 199, bark-cloth sheeting, four families, a fire in each corner; W208 DROP, no second sleep and no timed gap
+- Opened book — [[src-quarles-enchiridion-1644]] — remote W210 KEEP (2026-11-25), Century 2, chapter 54, rise at the end of the first sleep; the soul then has the least incumberance; W211 KEEP, return to bed if fancy does not show the magazine of high invention; W212 DROP, no second sleep and no timed gap
+- Opened broadside — [[src-art-of-thriving-1674]] — remote W214 KEEP (2026-11-25), leave the bed when first sleep has left you; "Dreams and Slumbers"; the morning star is in the same paragraph; W213 KEEP, printed for J. Coniers, 1674; W215 DROP, no second sleep and no timed gap
+- Opened poem — [[src-collier-womans-labour-1739]] — remote W219 KEEP (2026-11-26), printed page [16], rise at midnight to brew, and the wort boils over if they sleep; W217 KEEP, printed page [10], the men rest till the ensuing day; W220 DROP, no first sleep, no second sleep, and no timed gap
+- Opened edition — [[src-piers-plowman-skeat-1873]] — remote W222 KEEP (2026-11-26), Passus X, p. 162, lines 77–81, waking of nights, rise to the ruel to rock the cradle, then card, comb, clout, wash, rub, reel, and peel rushes; W223 KEEP, MS. G prints "walkynge," and "wolle" is only the MS. I variant; W224 DROP, no first sleep, no second sleep, and "bedside" is not the type
+- Opened book — [[src-louis-lettres-1752]] — remote W225 KEEP (2026-11-28), title leaf, M. Louis, Michel Lambert, rue S. Jacques, M.DCC.LII; W226 KEEP, the first letter in the contents is Celsus and Lancisi on the signs of death, page 1; W227 DROP, the 2024 sentence on the time of first sleep was not found in the book
+- Opened novel — [[src-sue-juif-errant-1844]] — remote W228 KEEP (2026-11-28), Bruxelles, Méline, Cans et compagnie, 1844; W229 KEEP, tome 2, chapter XV, "mon premier somme est fait" and "la langue me démange en diable"; W230 KEEP, the narrator sets the arrests in 1832; W231 DROP, no second sleep, and the English sentence in footnote 38 is not this wording
+- Opened play — [[src-dryden-lee-oedipus-1679]] — remote W232 KEEP (2026-11-28), Dryden and Lee, R. Bentley and M. Magnes, 1679; W233 KEEP, page 14, the report of Lajus "vanish'd in the business of the day" "like a morning dream"; W234 KEEP, the title-leaf Horace line, "Nocturna versate manu, versate diurna"; W235 DROP, no first or second sleep, and the capital "Like" is not the printed line
+- Opened book — [[src-whaley-poems-1745]] — remote W236 KEEP (2026-11-29), John Whaley, printed for the author, R. Manby and H. S. Cox, Ludgate-Hill, MDCCXLV; W238 KEEP, page [257], "Faithleſs as the Dream of Night, / Flitting with returning Light"; W239 DROP, no first or second sleep, and the dream is a simile for beauty
+- Opened edition — [[src-daniel-grosart-1885]] — remote W243 KEEP (2026-11-29), printed page 45, stanza 92, the dream "vaniſht with the light"; W242 KEEP, page 43, a fearful vision on the first night of the landing; W244 DROP, no first or second sleep, and the five-volume title is not this leaf
+- Opened play — [[src-tate-brutus-of-alba-1678]] — remote W245 KEEP (2026-11-29), N. Tate, licensed July 15, 1678, E. F. for Jacob Tonson; W246 KEEP, page 6, "But theſe are dreams, I'le rowze and ſhake 'em off"; W247 KEEP, "like a Trojan" is the sword stroke, and page 7 is "each Mornings Exercife"; W248 DROP, no first or second sleep, and "London: E.F." drops Tonson
+- Opened edition — [[src-virgil-aeneid-fairclough]] — remote W249 KEEP (2026-11-30), Fairclough Loeb vol. II, revised edition, first printed 1918; W250 KEEP, Aeneid 8.407, prima quies medio iam noctis abactae curriculo expulerat somnum, and the Lord of Fire rises to the forge; W251 KEEP, page 88, mid career of now waning night; Williams 1910, Night's course half run and the first repose had banished sleep; W252 DROP, no second sleep, and Ekirch's car of Night is not these pages
+- Opened manual — [[src-briand-hygiene-1828]] — remote W253 KEEP (2026-11-30), Jh. Briand, Nouvelle Edition, Paris, J.-S. Chaudé, and Montpellier, Sévalle, 1828; W254 KEEP, p. 377, waking after "le premier somme" is preferable to any other hour, and the rest of the night can repair the forces; W255 KEEP, p. 105, about three in the morning the pulse rises after the first sleep; W256 KEEP, pp. 388–389, ordinary dreams toward morning, and dreams tied to organic disease especially during the first sleep; W257 DROP, no second sleep and no clocked gap, and the opened year is 1828
+- Opened book — [[src-joubert-erreurs-1601]] — remote W258 KEEP (2026-11-30), Laur. Joubert, Rouen, Raphaël du Petit Val, 1601; W259 KEEP, p. 76, Livre II, chapter VII, do not know one's wife before sleep; W260 KEEP, p. 77, poor workers fall asleep on getting into bed, and the wife's part is after the rest, having slept, with more pleasure; W262 KEEP, p. 79, the most suitable hour is after the first sleep, then turn toward one's wife and soon return to sleep if one can; W263 DROP, no second sleep and no clocked gap, and Ekirch's one sentence joins page 77 to page 79
+- Unopened article — [[src-gallacher-1986]] — remote W264 DROP (2026-12-01), [[src-ekirch-2024]] journal page 256, "after the first sleep" and "not too frequently," no second sleep and no clocked gap; footnote 11 cites Gallacher, *Chaucer Review* xxi (1986), 211 n.6, and that page was not opened, so the twelfth-century sentence is not kept
+- Opened life — [[src-plutarch-themistocles-perrin]] — remote W265 KEEP (2026-12-01), Loeb vol. II, English p. 77, the Persian cried three times in the midst of his slumbers, "I have Themistocles the Athenian"; Greek p. 76, διὰ μέσων τῶν ὕπνων; W266 KEEP, English p. 11, sleepless o' nights, the trophy of Miltiades would not suffer him to sleep; W267 KEEP, English p. 83, asleep at midday, then quarters at night; W268 DROP, no first or second sleep, and "75 AD" is not this title leaf
+- Opened history — [[src-livy-moore-book-xxv]] — remote W269 KEEP (2026-12-02), Moore Loeb vol. VI, MCMLXXXIV, reprint list includes 1966; W270 KEEP, Book XXV, Latin p. 372, "Hannibal concubia nocte movit," English p. 373, "early in the night," and Nico attacks the sleeping sentries in their beds; W271 KEEP, the footnote glosses that hour as the first sound sleep, not yet intempesta, toward midnight; W272 DROP, the Latin does not print "primus somnus," and "27–9 BC" is not this title
+- Opened division of the day — [[src-macrobius-saturnalia-1]] — remote W273 KEEP (2026-12-02), von Jan 1.3.15, after vespera, prima fax, then concubia, then intempesta; Kaster prints "first torchlight," "bed time," and "dead of night"; W274 DROP, no first or second sleep
+- Opened dialogue — [[src-cicero-de-divinatione-1]] — remote W275 KEEP (2026-12-02), Müller 1915, Book I, section 57, "concubia nocte," the dreamer rises and goes back to bed; Falconer p. 287, "in the dead of the night"; W276 DROP, the section does not define the first sound sleep
+- Opened Greek — [[src-homer-odyssey-4]] — remote W278 KEEP (2026-12-02), Perseus 1999.01.0135, Book 4, line 400, the sun at mid-heaven; line 414, πρῶτα κατευνηθέντα ἴδησθε; line 450, ἔνδιος; the noun ὕπνος is not in the Proteus ambush; W282 DROP, no first sleep, no second sleep, and no clocked gap
+- Opened translation — [[src-chapman-odyssey-1885]] — remote W279 KEEP (2026-12-02), Shepherd, Chatto and Windus, 1885, Fourth Book, "In his first sleep"; the OCR prints 330 before that line and 332 after it; the same passage prints "When bright noon did flame"; Nicoll 1967, 2: 73, was not this file
+- Opened imprint — [[src-chapman-odysses-1615]] — remote W302 KEEP (2026-12-04), London, Field for Nathaniell Butter, year marked "[1615?]" in EEBO-TCP A03515; W303 KEEP, "In his first sleepe, call vp your hardiest cheare," after page break n="58"; W304 KEEP, "When heauens supremest height, the Sunne doth skall," and "to sleepe we fell. Rosie Aurora rose"; W305 KEEP, "When bright Noone did flame" and "First was a Lion"; W306 DROP, no second sleep, and Nicoll 1967, 2: 73, was not opened
+- Opened translation — [[src-murray-odyssey-1919]] — remote W280 KEEP (2026-12-02), Perseus 1999.01.0136, "so soon as you see him laid to rest," and card 435, "at noon"; W281 KEEP, [[src-ekirch-2001]] note 127 names Murray first among the translators said to misconstrue a Greek "first sleep"
+- Opened translation — [[src-lawrence-odyssey-1935]] — remote W307 KEEP (2026-12-05), T. E. Shaw (Colonel T. E. Lawrence), Oxford University Press, London, Humphrey Milford, U.S.A. 1932, this form in England 1935; W308 KEEP, leaf headed "56 ODYSSEY," "When you see him settle down"; W309 KEEP, leaf headed "BOOK IV 57," "At noon," "Then he laid himself down"; W310 DROP, no "first sleep" and no second sleep
+- Opened translation — [[src-rieu-odyssey]] — remote W311 KEEP (2026-12-05), E. V. Rieu, Penguin Books, Harmondsworth; the date line reads "Pint published 194s," and the year was not read; W312 KEEP, p. 73, "round about high noon," "Directly you see him settled"; p. 74, "At midday," "he too lay down to sleep"; W313 KEEP, p. 78, a later shore night, then "the first rosy light of Dawn"; W314 DROP, no "first sleep" and no second sleep
+- Opened translation — [[src-loyd-colomba-1901]] — remote W315 KEEP (2026-12-05), Lady Mary Loyd, P. F. Collier & Son, New York; Chapter XIV, the page that ends at footer 120, "just waked out of her beauty sleep"; W317 DROP, no second sleep and no clocked gap
+- Opened French — [[src-merimee-colomba]] — remote W316 KEEP (2026-12-05), Gutenberg eBook 16239, chapter XIV, "réveillée de son premier somme"; the header prints "(1840)"; W317 DROP, no second sleep, and the header is not a photographed 1840 leaf
+- Opened translation — [[src-fitzgerald-odyssey]] — remote W318 KEEP (2026-12-06), translation copyright 1961, Farrar, Straus and Giroux ebook September 2011, eISBN 9781466801479; W319 KEEP, Book IV, "When the sun hangs at high noon in heaven," "he lies down like a shepherd with his flock," "When at last he slept"; W320 KEEP, both shore sleeps end at Dawn; W321 DROP, no "first sleep" and no second sleep
+- Opened translation — [[src-fagles-odyssey]] — remote W322 KEEP (2026-12-06), Robert Fagles, Viking Penguin, 1996, ISBN 0-670-82162-4; W323 KEEP, Book 4, OCR folio 137, "striding at high noon," "Soon as you see him bedded down," "sleep at first"; W324 KEEP, OCR folio 138, "At high noon," "Then down he lay and slept"; W325 DROP, no "first sleep" and no second sleep; three Mandelbaum copies returned 401
+- Opened novel — [[src-diderot-bijoux-assezat-1875]] — remote W326 KEEP (2026-12-06), Assézat, Garnier, Paris, 1875, tome IV; W327 KEEP, p. 171, "premier somme, entre sept et huit," and she is being put to bed; W328 KEEP, p. 173, the jewel falls silent, Mangogul rests, and he is woken about five in the evening for the opera; W329 KEEP, p. 293, "dans mon premier somme," a gallery of books; W330 KEEP, p. 298, she wakes with a start; W333 DROP, no second sleep; the English page is [[src-hawkes-indiscreet-jewels-1993]]
+- Opened translation — [[src-freeman-indiscreet-toys-1749]] — remote W332 KEEP (2026-12-06), Tobago, MDCCXLIX, sold by R. Freeman; page (80), "firit fleep, between seven and eight"; Gutenberg prints "first sleep"; W331 KEEP, volume II contents, Mirzoza's dream, p. 83, and Gutenberg "I was in my first sleep"; W333 DROP, no "beauty sleep" and no second sleep
+- Opened history — [[src-pausanias-jones-ormerod]] — remote W283 KEEP (2026-12-03), Jones and Ormerod, Heinemann and Putnam, MCMXXVI, volume II; the preface gives the English through the end of Book IV to Ormerod; W284 KEEP, p. 311, "at the time of the first sleep," Greek p. 310, περὶ ὕπνον πρῶτον, after the eighth month, about three hundred lost; W285 DROP, no second sleep and no clocked gap; the 1966 leaf was not this file
+- Opened Latin — [[src-virgil-aeneid-1]] — remote W286 KEEP (2026-12-03), Aeneid 1.470, "primo quae prodita somno," Rhesus's tents in a pictura, Tydides, horses before fodder and the Xanthus; W288 DROP, no second sleep and no clocked gap; New York, [1965], page 43, was not opened
+- Opened translation — [[src-dryden-aeneis-book-1]] — remote W287 KEEP (2026-12-03), Wikisource Aeneis Book I, "betray'd to nightly view" and "slumb'ring Lord"; the page does not print "first sleep"; not the 1965 leaf
+- Opened lives — [[src-plutarch-lives-dryden-clough]] — remote W289 KEEP (2026-12-04), Dryden revised by Arthur Hugh Clough, Modern Library, New York, Random House; no year on the title; W290 KEEP, p. 630, others' first sleep; W291 KEEP, p. 1208, after his first sleep, until the third watch; W292 KEEP, LYSANDER 543, about the first sleep, the sally to Haliartus; W293 KEEP, Greek περὶ πρῶτον ὕπνον, Perrin "till others wake"; W294 KEEP, πρῶτον ὕπνον ἐξορμήσαντες, Perrin "early in the night"; W295 DROP, no second sleep, and 1979 is not this title
+- Opened life — [[src-plutarch-brutus-perrin]] — remote W297 KEEP (2026-12-04), Loeb VI, 1918, Greek p. 204, πρῶτον ἀφʼ ἑσπέρας ἐπινυστάξειε, not πρῶτος ὕπνος; W298 KEEP, English p. 205, "first doze"; W299 KEEP, third watch, then ἐπηγρύπνησεν until day; W301 DROP, no second sleep
+- Opened contes — [[src-lafontaine-marty-laveaux-contes]] — remote W334 KEEP (2026-12-07), Marty-Laveaux, Paris, Chez P. Jannet, tome II; W335 KEEP, five tales, "premier somme" or "premier sommeil," Hermite page headed "Deuxiesme Partie. 143"; W338 DROP, no second sleep
+- Opened English — [[src-lafontaine-tales-gutenberg-5300]] — remote W336 KEEP (2026-12-07), eBook 5300, "asleep," "in sleep were lost," "plunged in sleep," "hushed in sleep," "Morpheus' robe"; W338 DROP, no "first sleep"
+- Opened London — [[src-lafontaine-tales-aldus-1903]] — remote W337 KEEP (2026-12-07), date line "M C - M - III," p. 99 and p. 276; W338 DROP, not the undated leaf, and no second sleep
+- Opened sonnet — [[src-sonetti-burleschi-massera-1920]] — remote W339 KEEP (2026-12-07), Massera, Laterza, Bari, 1920, Folgore, III Febbraio, p. 158, "fin al primo sonno," then rest until morning; W341 DROP, no second sleep; Chubb 1960 was not opened
+- Opened English — [[src-rossetti-collected-works-1887]] — remote W340 KEEP (2026-12-07), Ellis and Elvey, London, 1887, February, p. 335, "the first watch," then "sound sleep" until day; W341 DROP, no second sleep, and not the Chubb page
+- Opened poems — [[src-wergeland-poems-gathorne-hardy]] — remote W342 KEEP (2026-12-07), HathiTrust `wu.89099429813`, p. 134, "THE DREAM," Gathorne-Hardy, "Den engelske Lods," 1844; W343 KEEP, p. 137, "early slumber" of the fair towns, beside the vessel; W345 DROP, no second sleep; W346 DROP, p. 126 "heavenly sleep" is not "beauty sleep"; the 1970 Westport leaf was not opened
+- Opened poem — [[src-wergeland-den-engelske-lods-12844]] — remote W344 KEEP (2026-12-07), Gutenberg eBook 12844, section III, "nu i første Søvn nedsænkte"; header "Utgitt første gang 1844," and this file is not that leaf; W345 DROP, no second sleep
+- Opened translation — [[src-hawkes-indiscreet-jewels-1993]] — remote W347 KEEP (2026-12-08), Google Books `H8dcAAAAMAAJ`, page v, Sophie Hawkes, Marsilio, New York; no opened leaf printed 1993; W348 KEEP, p. 38, "first sleep, between seven and eight"; W349 KEEP, p. 40, "five in the afternoon"; W350 KEEP, p. 174, "first moments of sleep," a gallery of books; W351 DROP, no second sleep
+- Opened translation — [[src-shapiro-la-fontaine-bawdy]] — remote W352 KEEP (2026-12-11), Google Books `IlI-5dwORKMC`, snippet `PP6`, "Copyright © 1992 by Princeton University Press"; W353 KEEP, p. XXI, Clarac 1934; W354 KEEP, p. 6, "pendant son premier somme"; W355 KEEP, p. 7, "when you're sleeping" and "Tonight"; W356 KEEP, p. 125, "That night, with horn in hand"; W357 CONTESTED, the p. 124 snippet prints "Au premier somme" and the full scan does not; W358 DROP, no second sleep
+- Opened book — [[src-chubb-months-1960]] — remote W359 KEEP (2026-12-11), copyright leaf, "Copyright 1960 by Thomas Caldecot Chubb," LC Card No. 60-11604; W362 KEEP, sequence 24, "fin al primo sonno," then rest until morning; W363 KEEP, sequence 25, "Till sleep comes" and "snore till dawn"; W365 DROP, no "first sleep" and no second sleep
+- Opened London — [[src-lafontaine-tales-bibliophilists-1896]] — remote W367 KEEP (2026-12-12), Society of English Bibliophilists, both titles "MDCCCXCVI"; W369 KEEP, vol. I, p. 22, "when he's asleep"; W370 KEEP, vol. II, p. 56, "in sleep were lost," then break of day; W371 KEEP, vol. II, p. 84, "hushed in sleep"; W372 KEEP, vol. I, p. 164, "plunged in sleep"; W373 KEEP, vol. II, p. 229, "Morpheus' robe," p. 230, midnight; W374 DROP, not the n.d. leaf, and no "first sleep" and no second sleep
+- Opened farce — [[src-murphy-upholsterer-1758]] — remote W375 KEEP (2026-12-13), P. Vaillant, Southampton-street, MDCCLVIII; W377 KEEP, p. 39, "before you're out of your first Sleep," then Feeble runs off; W378 KEEP, p. 35, "Past Eleven o'Clock" and "he shan't Sleep"; W382 DROP, no second sleep and no clocked gap
+- Opened sketch — [[src-kay-lancashire-diary-1895]] — remote W383 KEEP (2026-12-14), Southport, J. W. Hudson, 39 London Street, 1895, "1737 TO 1750"; W384 KEEP, age 21 in 1737, nearly to 1750, 432 pages, a prayer after each day; W385 KEEP, 12 May 1740, forty thousand sheep in Connaught; W387 DROP, no "sleep," no "dream," and no "first sleep"; the surname Kay is not in the file
+- Opened extracts — [[src-brockbank-kay-extracts-1959]] — remote W392 KEEP (2026-12-15), *Medical History* 3 (1959): 58–68; W393 KEEP, Richard Kay of Baldingstone, born "20 March 1715/I6"; W394 KEEP, typed copy 217 pages, original 432 foolscap pages; W395 KEEP, died 2 October, age thirty-five; W396 KEEP, 24 September 1746, "deep sleep," and 17 October 1748, "asleep" at daylight; W398 DROP, no dream sentence and no "first sleep"
+- Opened note — [[src-ekirch-2001]] — remote W397 KEEP (2026-12-15), "upon my Knees," note 115, August 20, 1737, "Neary Bury," Manchester, 1968, pages 12 and 39; W399 DROP, those pages were not opened, and the Kay sentences name no first sleep
+- Opened folio — [[src-jonson-works-1692]] — remote W401 KEEP (2026-12-16), running head "The New Inn. 743," "Lov. Is this a Dream now, after my firſt Sleep," then "Let's all go ſleep" and "They go out , with a Song"; W404 DROP, no second sleep and no clock hour; [[src-tennant-new-inn-1908]] W403 KEEP, p. 113, "dreame" and "firſt sleepe," no 1692 variant on those words; W405 CONTESTED, Conyers versus Convers
+- Opened tragedy — [[src-philips-revengeful-queen-1698]] — remote W406 KEEP (2026-12-17), WILLIAM PHILIPS, P. Buck, Fleet-street, 1698; W408 KEEP, Act V, the leaf TCP numbers 39, "Vast Prerogative of Sleep" and "one Hours sleep"; W409 DROP, no first sleep and no second sleep
+- Opened diary — [[src-wodrow-analecta]] — remote W410 KEEP (2026-12-18), Maitland Club, volume II M.DCCC.XLII and volume III M.DCCC.XLIII; W411 KEEP, volume II, p. 374, January 1723, "whither he dreamed it, or seemed to see it in reality," about two hundred children at the Cross; W412 KEEP, volume III, p. 374, is February 1727 and is not that sentence; W414 KEEP, volume III, p. 496, bed about ten, up against twelve or one, two or three hours much sleep; W413 DROP, no first sleep and no second sleep, and note 116's "3" is not volume II
+- Opened English — [[src-sue-wandering-jew-gutenberg-3350]] — remote W388 KEEP (2026-12-14), Gutenberg eBook 3350, 25 October 2004, updated 8 January 2021, David Widger; not *The New World* page 680; W389 KEEP, chapter XXXI, "my first sleep is over" and "my tongue itches deucedly"; W390 KEEP, chat in the dark until daybreak, and chapter XXXII, already risen; W391 DROP, no second sleep, and not "devouring me"
+
+## Related
+
+- [[synthesis-segmented-sleep]]
+- [[src-wodrow-analecta]]
+- [[entity-robert-wodrow]]
+- [[src-kay-lancashire-diary-1895]]
+- [[src-sue-wandering-jew-gutenberg-3350]]
+- [[src-amyraut-divine-dreams-1676]]
+- [[src-art-of-thriving-1674]]
+- [[src-aubrey-miscellanies-1696]]
+- [[src-bacon-works-1765]]
+- [[src-baldwin-beware-the-cat-1570]]
+- [[src-barkstead-okey-corbet-1662]]
+- [[src-blackbourn-clitie-1688]]
+- [[src-bohannan-1953]]
+- [[src-bohannan-tiv-1969]]
+- [[src-boorde-furnivall-1870]]
+- [[src-boyce-2023]]
+- [[src-caryl-job-1677]]
+- [[src-cicero-de-divinatione-1]]
+- [[entity-marcus-tullius-cicero]]
+- [[src-homer-odyssey-4]]
+- [[entity-homer]]
+- [[src-chapman-odysses-1615]]
+- [[src-chapman-odyssey-1885]]
+- [[entity-allardyce-nicoll]]
+- [[entity-george-chapman]]
+- [[src-murray-odyssey-1919]]
+- [[entity-a-t-murray]]
+- [[src-pausanias-jones-ormerod]]
+- [[entity-pausanias]]
+- [[entity-h-a-ormerod]]
+- [[entity-w-h-s-jones]]
+- [[src-civil-wars-of-bantam-1683]]
+- [[src-collier-womans-labour-1739]]
+- [[src-crichton-browne-stray-leaves-1927]]
+- [[src-cudworth-lincolns-inn-1664]]
+- [[src-daniel-grosart-1885]]
+- [[entity-samuel-daniel]]
+- [[src-davenant-unfortunate-lovers-1643]]
+- [[src-digby-receipts-1675]]
+- [[src-dryden-lee-oedipus-1679]]
+- [[entity-john-dryden]]
+- [[entity-nathaniel-lee]]
+- [[src-whaley-poems-1745]]
+- [[entity-john-whaley]]
+- [[src-ekirch-2001]]
+- [[src-ekirch-2016]]
+- [[src-ekirch-2024]]
+- [[src-thevet-1878]]
+- [[src-erasmus-allen-3032]]
+- [[src-fidge-english-gusman-1652]]
+- [[src-gombauld-endimion-1639]]
+- [[src-hawkes-indiscreet-jewels-1993]]
+- [[entity-sophie-hawkes]]
+- [[src-haydocke-oneirologia-1605]]
+- [[src-joubert-erreurs-1601]]
+- [[src-lafontaine-marty-laveaux-contes]]
+- [[src-lafontaine-tales-aldus-1903]]
+- [[entity-jean-de-la-fontaine]]
+- [[src-chubb-months-1960]]
+- [[entity-thomas-caldecot-chubb]]
+- [[src-sonetti-burleschi-massera-1920]]
+- [[src-rossetti-collected-works-1887]]
+- [[entity-folgore-da-san-gimignano]]
+- [[entity-dante-gabriel-rossetti]]
+- [[src-gallacher-1986]]
+- [[entity-patrick-j-gallacher]]
+- [[src-plutarch-themistocles-perrin]]
+- [[src-plutarch-lives-dryden-clough]]
+- [[entity-plutarch]]
+- [[entity-arthur-hugh-clough]]
+- [[entity-laurent-joubert]]
+- [[src-locke-essay-1690]]
+- [[src-livy-moore-book-xxv]]
+- [[entity-livy]]
+- [[src-louis-lettres-1752]]
+- [[src-macrobius-saturnalia-1]]
+- [[entity-macrobius]]
+- [[src-new-practice-of-piety-1749]]
+- [[src-perkins-jude-1606]]
+- [[src-piers-plowman-skeat-1873]]
+- [[entity-william-langland]]
+- [[src-quarles-enchiridion-1644]]
+- [[src-shirley-constant-maid-1640]]
+- [[src-sidney-defence-of-poesie-1595]]
+- [[src-sue-juif-errant-1844]]
+- [[entity-eugene-sue]]
+- [[src-taillepied-psichologie-1588]]
+- [[src-tate-brutus-of-alba-1678]]
+- [[src-virgil-aeneid-fairclough]]
+- [[entity-virgil]]
+- [[src-briand-hygiene-1828]]
+- [[entity-joseph-briand]]
+- [[src-wehr-1992]]
+- [[src-wehr-1993]]
+- [[src-wehr-2001]]
+- [[src-wickham-1895]]
+- [[src-wright-2013]]
+- [[src-yetish-2015]]
+- [[entity-a-roger-ekirch]]
+- [[entity-andre-thevet]]
+- [[entity-john-aubrey]]
+- [[entity-andrew-boorde]]
+- [[entity-desiderius-erasmus]]
+- [[entity-e-g]]
+- [[entity-francis-bacon]]
+- [[entity-francis-quarles]]
+- [[entity-george-fidge]]
+- [[entity-h-a-wickham]]
+- [[entity-j-hodges]]
+- [[entity-j-roberts]]
+- [[entity-james-crichton-browne]]
+- [[entity-mary-collier]]
+- [[entity-james-shirley]]
+- [[entity-jean-ogier-de-gombauld]]
+- [[entity-john-choler]]
+- [[entity-john-locke]]
+- [[entity-joseph-caryl]]
+- [[entity-kenelm-digby]]
+- [[entity-kenneth-wright]]
+- [[entity-laura-bohannan]]
+- [[entity-miles-corbet]]
+- [[entity-moise-amyraut]]
+- [[entity-nahum-tate]]
+- [[entity-niall-boyce]]
+- [[entity-noel-taillepied]]
+- [[entity-paul-bohannan]]
+- [[entity-philip-sidney]]
+- [[entity-ralph-cudworth]]
+- [[entity-richard-blackbourn]]
+- [[entity-richard-haydocke]]
+- [[entity-sarah-cowper]]
+- [[entity-thomas-wehr]]
+- [[entity-william-baldwin]]
+- [[entity-william-davenant]]
+- [[entity-william-perkins]]
+- [[src-murphy-upholsterer-1758]]
+- [[entity-arthur-murphy]]
