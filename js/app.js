@@ -7,6 +7,41 @@
   var headerSearch = document.getElementById("header-search");
   var navToggle = document.querySelector(".nav-toggle");
   var mobilePanel = document.getElementById("mobile-panel");
+  var SITE_TITLE = "The Art and History of Sleeping";
+  var ART_TOPIC_IDS = [
+    "beds-and-bedding",
+    "sleep-hygiene",
+    "siesta-and-the-workday",
+    "sleep-duration",
+    "circadian-biology",
+  ];
+  var ART_GUIDE = [
+    {
+      id: "beds-and-bedding",
+      heading: "Sleep environments",
+      body: "Beds, mattresses, and bedding are the physical setting of rest. The wiki files the Great Bed of Ware and James Marshall’s mattress patent as object and invention records, with measurements and dates kept on the source pages.",
+    },
+    {
+      id: "sleep-hygiene",
+      heading: "Routines, hygiene, and naps",
+      body: "Sleep hygiene and planned rest sit here as practical craft: caffeine, timing, noise, and naps. The catalog keeps the Irish review and the NASA cockpit-rest study as what those documents themselves report, including where general-population tests are lacking.",
+    },
+    {
+      id: "siesta-and-the-workday",
+      heading: "The siesta and the workday",
+      body: "Midday rest is a cultural practice as well as a labor question. The topic pages follow Spanish working-time rules and ask whether any statute actually orders a midday sleep.",
+    },
+    {
+      id: "sleep-duration",
+      heading: "How long to sleep",
+      body: "Recommended duration is part of the art of a night’s rest. The wiki records the 2015 consensus ranges and the contested upper and lower tails, without treating eight hours as a required rule.",
+    },
+    {
+      id: "circadian-biology",
+      heading: "Timing and the body clock",
+      body: "When sleep falls in the day is as much a craft of timing as a laboratory measurement. Circadian pages keep the intrinsic-period, lesion, camping, and long-night studies with their locators.",
+    },
+  ];
 
   var KIND_LABELS = {
     concept: "Topic",
@@ -39,6 +74,7 @@
     var segs = path.split("/").filter(Boolean);
     if (segs[0] === "browse") return { name: "browse", params: params };
     if (segs[0] === "search") return { name: "search", params: params };
+    if (segs[0] === "art") return { name: "art", params: params };
     if (segs[0] === "page" && segs[1]) {
       return { name: "page", slug: segs[1], section: segs[2] || "", params: params };
     }
@@ -51,6 +87,7 @@
       var key = link.getAttribute("data-nav");
       var current = false;
       if (route.name === "home" && key === "home") current = true;
+      if (route.name === "art" && key === "art") current = true;
       if (route.name === "browse" && key === "browse" && !route.params.kind) current = true;
       if (route.name === "browse" && key === "syntheses" && route.params.kind === "synthesis") current = true;
       if (route.name === "browse" && key === "sources" && route.params.kind === "source") current = true;
@@ -151,21 +188,46 @@
     );
   }
 
+  function topicById(id) {
+    return data.topics.filter(function (topic) {
+      return topic.id === id;
+    })[0] || null;
+  }
+
+  function topicCard(topic) {
+    var page = pageBySlug(topic.concept);
+    if (!page) return "";
+    return (
+      '<article class="topic-card"><p class="eyebrow">Topic</p><h3><a href="#/page/' +
+      encodeURIComponent(page.slug) +
+      '">' +
+      escapeHtml(page.title) +
+      "</a></h3><p>" +
+      escapeHtml(page.summary) +
+      '</p><p style="margin-top:0.7rem"><a href="#/page/' +
+      encodeURIComponent(topic.synthesis) +
+      '">Read the synthesis</a></p></article>'
+    );
+  }
+
   function renderHome() {
     var counts = data.counts;
     var topics = data.topics.map(function (topic) {
       return pageBySlug(topic.concept);
     }).filter(Boolean);
+    var artTopics = ART_TOPIC_IDS.map(topicById).filter(Boolean);
     var syntheses = catalog().filter(function (entry) {
       return entry.kind === "synthesis";
     });
     var html = "";
     html += '<section class="hero">';
     html += "<div>";
-    html += '<p class="eyebrow">Segmented nights, statutes, beds, and measured sleep</p>';
-    html += "<h1>How people slept, and what the record can actually show.</h1>";
+    html += '<p class="eyebrow">Beds, routines, segmented nights, and measured sleep</p>';
+    html += "<h1>The craft of rest, and what the record can actually show.</h1>";
     html +=
-      '<p class="lede">This reading room gathers the research wiki on first and second sleep, the siesta and the workday, beds and bedding, sleep stages, circadian biology, recommended duration, deprivation, and sleep debt. Each page keeps its locators, quotations, and evidence labels.</p>';
+      '<p class="lede">This reading room gathers the research wiki on the art of sleeping—beds and bedding, sleep hygiene, naps, the siesta, and the timing of rest—and on the history of first and second sleep, sleep stages, circadian biology, recommended duration, deprivation, and sleep debt. Each page keeps its locators, quotations, and evidence labels.</p>';
+    html +=
+      '<p class="hero-actions"><a class="text-link" href="#/art">Open the art of sleeping guide</a></p>';
     html += "</div>";
     html += '<aside class="hero-panel"><h2>The catalog</h2><div class="stat-grid">';
     html += '<div class="stat"><strong>' + counts.concept + "</strong><span>Topics</span></div>";
@@ -175,18 +237,23 @@
     html += "</div></aside></section>";
     html +=
       '<p class="notice">No primary source is currently deposited in the research raw folder. Wiki pages seeded from the legacy ledger remain <strong>LEGACY-UNVERIFIED</strong>. A ledger label of kept, contested, or dropped is provenance. It is not a wiki KEEP, CONTESTED, DROP, or SUPERSEDED ruling.</p>';
-    html += '<h2 class="section-title">Eight questions</h2><div class="topic-grid">';
-    topics.forEach(function (topic) {
-      html +=
-        '<article class="topic-card"><p class="eyebrow">Topic</p><h3><a href="#/page/' +
-        encodeURIComponent(topic.slug) +
-        '">' +
-        escapeHtml(topic.title) +
-        "</a></h3><p>" +
-        escapeHtml(topic.summary) +
-        '</p><p style="margin-top:0.7rem"><a href="#/page/' +
-        encodeURIComponent(topic.synthesis) +
-        '">Read the synthesis</a></p></article>';
+    html += '<h2 class="section-title">The art of sleeping</h2>';
+    html +=
+      '<p class="lede section-lede">Practical craft sits beside the historical record: the room and the bed, the night’s routine, planned naps, midday rest, and how long and when people sleep. These pages keep the same evidence labels as the rest of the catalog.</p>';
+    html += '<div class="topic-grid">';
+    artTopics.forEach(function (topic) {
+      html += topicCard(topic);
+    });
+    html += "</div>";
+    html += '<h2 class="section-title">Eight questions</h2>';
+    html +=
+      '<p class="lede section-lede">The historical and scientific questions remain the spine of the wiki: segmented nights, the workday, beds, stages, circadian biology, duration, deprivation, and hygiene.</p>';
+    html += '<div class="topic-grid">';
+    topics.forEach(function (page) {
+      var topic = data.topics.filter(function (item) {
+        return item.concept === page.slug;
+      })[0];
+      if (topic) html += topicCard(topic);
     });
     html += "</div>";
     html += '<h2 class="section-title">Syntheses</h2><div class="card-grid">';
@@ -195,9 +262,45 @@
     });
     html += "</div>";
     html +=
-      '<h2 class="section-title">Browse the archive</h2><p class="lede">Use the catalog to filter by topic, era, sources, entities, and syntheses, or search a phrase such as <a href="#/search?q=first%20sleep">first sleep</a>, <a href="#/search?q=siesta">siesta</a>, or <a href="#/search?q=sleep%20debt">sleep debt</a>.</p>';
+      '<h2 class="section-title">Browse the archive</h2><p class="lede">Use the catalog to filter by topic, era, sources, entities, and syntheses, or search a phrase such as <a href="#/search?q=first%20sleep">first sleep</a>, <a href="#/search?q=siesta">siesta</a>, <a href="#/search?q=mattress">mattress</a>, or <a href="#/search?q=sleep%20debt">sleep debt</a>.</p>';
     main.innerHTML = html;
-    document.title = "History of Sleeping";
+    document.title = SITE_TITLE;
+  }
+
+  function renderArt() {
+    var html = '<section class="browse-head">';
+    html += '<p class="eyebrow">Art of sleeping</p>';
+    html += "<h1>A guide to the craft of rest</h1>";
+    html +=
+      '<p class="lede">The art of sleeping, in this reading room, is the practical and cultural side of rest: sleep environments, routines and techniques, naps, the siesta, and the timing and duration of a night. The guide points to existing wiki pages. It does not add new findings, and it does not turn hygiene lists into proven cures.</p></section>';
+    html +=
+      '<p class="notice">Each linked page keeps its locators and evidence labels. Where a review finds that general-population support for a hygiene rule is lacking, that limit stays on the page.</p>';
+    ART_GUIDE.forEach(function (section) {
+      var topic = topicById(section.id);
+      if (!topic) return;
+      var page = pageBySlug(topic.concept);
+      html += '<article class="art-section" id="' + escapeHtml(section.id) + '">';
+      html += '<p class="eyebrow">Topic</p>';
+      html += "<h2>" + escapeHtml(section.heading) + "</h2>";
+      html += "<p>" + escapeHtml(section.body) + "</p>";
+      if (page) {
+        html +=
+          '<p class="art-links"><a href="#/page/' +
+          encodeURIComponent(page.slug) +
+          '">' +
+          escapeHtml(page.title) +
+          '</a> · <a href="#/page/' +
+          encodeURIComponent(topic.synthesis) +
+          '">Read the synthesis</a> · <a href="#/browse?topic=' +
+          encodeURIComponent(topic.id) +
+          '">Browse this topic</a></p>';
+      }
+      html += "</article>";
+    });
+    html +=
+      '<h2 class="section-title">History still on the shelf</h2><p class="lede">Segmented sleep, sleep stages, and sleep debt remain in the catalog with the same cross-links. Start with <a href="#/page/concept-segmented-sleep">segmented sleep</a>, <a href="#/page/concept-sleep-stages">sleep stages</a>, or <a href="#/page/concept-sleep-deprivation">sleep deprivation and sleep debt</a>.</p>';
+    main.innerHTML = html;
+    document.title = "Art of sleeping · " + SITE_TITLE;
   }
 
   function filterButton(label, key, value, current) {
@@ -279,7 +382,7 @@
         location.hash = browseHash(next);
       });
     });
-    document.title = (asSearch ? "Search" : "Catalog") + " · History of Sleeping";
+    document.title = (asSearch ? "Search" : "Catalog") + " · " + SITE_TITLE;
   }
 
   function renderPage(route) {
@@ -287,7 +390,7 @@
     if (!page) {
       main.innerHTML =
         '<section class="error-state"><h1>Page not found</h1><p>That page is not in the catalog. <a href="#/browse">Return to the catalog</a>.</p></section>';
-      document.title = "Page not found · History of Sleeping";
+      document.title = "Page not found · " + SITE_TITLE;
       return;
     }
     var html = '<article class="page-layout">';
@@ -330,7 +433,7 @@
     }
     html += "</aside></article>";
     main.innerHTML = html;
-    document.title = page.title + " · History of Sleeping";
+    document.title = page.title + " · " + SITE_TITLE;
     if (route.section) {
       var target = document.getElementById(route.section);
       if (target) target.scrollIntoView();
@@ -356,10 +459,11 @@
     if (route.name === "browse") renderBrowse(route, false);
     else if (route.name === "search") renderBrowse({ name: "browse", params: route.params }, true);
     else if (route.name === "page") renderPage(route);
+    else if (route.name === "art") renderArt();
     else if (route.name === "missing") {
       main.innerHTML =
         '<section class="error-state"><h1>Page not found</h1><p>That route is not in the reading room. <a href="#/">Return home</a>.</p></section>';
-      document.title = "Page not found · History of Sleeping";
+      document.title = "Page not found · " + SITE_TITLE;
     } else renderHome();
     if (document.activeElement !== searchInput) main.focus({ preventScroll: true });
   }
