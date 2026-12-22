@@ -8,6 +8,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Public site
+
+The public GitHub Pages site is titled **The Art and History of Sleeping**. Keep the live base path `/history-of-sleeping/` so existing links continue to resolve. `scripts/build.js` writes `_site/` from `site/` and `research/wiki/`.
+
 ## Research
 
 The sleep-research workspace is governed by [`research/AGENTS.md`](research/AGENTS.md). Read it before any change under `research/`. `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` are immutable provenance. Application code stays under the Next.js rules above.
