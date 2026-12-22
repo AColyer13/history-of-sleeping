@@ -1,6 +1,6 @@
-# History of Sleeping
+# The Art and History of Sleeping
 
-A zero-dependency static reading room for the research wiki on segmented sleep, the siesta, beds, sleep stages, circadian biology, and sleep debt.
+A zero-dependency static reading room for the research wiki on the art of sleeping—beds and bedding, sleep hygiene, naps, and the siesta—and the documented history of segmented sleep, sleep stages, circadian biology, duration, and sleep debt.
 
 The site is vanilla HTML, CSS, and JavaScript. `scripts/build.js` parses `research/wiki/` with Node’s built-in `fs` and `path` modules and writes an allowlisted `_site/` directory for GitHub Pages.
 

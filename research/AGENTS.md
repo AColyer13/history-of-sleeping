@@ -1,6 +1,6 @@
 # Research method
 
-This directory is the LLM wiki and the autoresearch workspace for The History and Art of Sleeping. Two human-owned methods share it.
+This directory is the LLM wiki and the autoresearch workspace for The Art and History of Sleeping. Two human-owned methods share it.
 
 The wiki compiles sources into markdown the agent maintains. `raw/` is the source of truth. `wiki/` is the compiled knowledge. This file is the schema.
 
